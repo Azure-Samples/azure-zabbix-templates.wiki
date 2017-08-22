@@ -1,5 +1,5 @@
 Welcome to the azure-zabbix-templates wiki!
-# Trouble Shooting
+# Troubleshooting
 
 If diagnostic data does not show up in portal, please go through following check items:
 
